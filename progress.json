@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:26:47.618Z",
+  "generated_at": "2026-12-17T07:30:55.275Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -49,9 +49,9 @@
       "url": "https://www.deep-ml.com/problems/6",
       "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
       "first_solved_at": "2026-12-17T07:26:46.275Z",
-      "last_pushed_at": "2026-12-17T07:26:46.275Z",
+      "last_pushed_at": "2026-12-17T07:30:54.372Z",
       "language": "python",
-      "lines": 9
+      "lines": 16
     }
   }
 }
